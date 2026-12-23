@@ -5,7 +5,7 @@ MineSaver-Lobby. Das Plugin lädt die Datei direkt von hier (Adresse in der `con
 unter `pack.public-url`).
 
 - **Paket:** [MineSaverMenu-pack.zip](MineSaverMenu-pack.zip)
-- **Prüfsumme:** f3e70d3e27835fb8999c41604e5620fbdbbcb8bf ([MineSaverMenu-pack.sha1](MineSaverMenu-pack.sha1))
+- **Prüfsumme:** 52396781e82465418034d7ca8334e526a32a6a5b ([MineSaverMenu-pack.sha1](MineSaverMenu-pack.sha1))
 
 Bei jeder Änderung an den Menü-Inhalten erzeugt das Plugin das Paket neu und die neue
 Datei wird hier hochgeladen. Ältere Versionen liegen in der Commit-Historie; die passende
